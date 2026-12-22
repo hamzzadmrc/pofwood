@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hamzzadmrc.github.io/pofwood/sitemap.xml
